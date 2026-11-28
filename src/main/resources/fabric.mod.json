@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "nuclear_tnt",
+  "version": "${version}",
+  "name": "Nuclear TNT",
+  "description": "Client-side only: TNT explosions become huge 3D particle mushroom-cloud nukes. Fully configurable in-game through Mod Menu.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.nucleartnt.NuclearTntClient"],
+    "modmenu": ["io.github.nucleartnt.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "update_checker": false
+    }
+  }
+}
