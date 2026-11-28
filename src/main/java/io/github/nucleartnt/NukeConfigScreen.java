@@ -74,7 +74,7 @@ public class NukeConfigScreen extends Screen {
         addRenderableWidget(Button.builder(Component.literal("Preview Nuke"), b -> {
             NukeConfig.save();
             if (this.minecraft != null) {
-                this.minecraft.setScreen(null);
+                this.minecraft.setScreenAndShow(null);
                 NukeManager.spawnPreview(this.minecraft);
             }
         }).bounds(cx - 155, by, 100, 20).build());
@@ -92,7 +92,7 @@ public class NukeConfigScreen extends Screen {
     public void onClose() {
         NukeConfig.save();
         if (this.minecraft != null) {
-            this.minecraft.setScreen(parent);
+            this.minecraft.setScreenAndShow(parent);
         }
     }
 
