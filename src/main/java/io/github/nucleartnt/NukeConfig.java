@@ -203,7 +203,7 @@ public final class NukeConfig {
         if (flashTex == null) flashTex = d.flashTex;
         scale = Math.max(0.1, Math.min(10.0, scale));
         duration = Math.max(3.0, Math.min(60.0, duration));
-        density = Math.max(0.05, Math.min(5.0, density));
+        density = Math.max(0.05, Math.min(100.0, density));
         maxActive = Math.max(1, Math.min(20, maxActive));
         particleSize = Math.max(0.2, Math.min(4.0, particleSize));
         riseSpeed = Math.max(0.1, Math.min(5.0, riseSpeed));

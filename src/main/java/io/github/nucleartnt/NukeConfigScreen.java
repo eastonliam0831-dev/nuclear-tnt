@@ -103,7 +103,7 @@ public class NukeConfigScreen extends Screen {
         cycle("Model", NukeConfig.Model.values(), () -> c.model, v -> c.model = v, m -> m.label);
         slider("Scale", 0.25, 6.0, c.scale, "%.2f", v -> c.scale = v);
         slider("Duration (s)", 3, 40, c.duration, "%.0f", v -> c.duration = v);
-        slider("Particle Density", 0.1, 3.0, c.density, "%.2f", v -> c.density = v);
+        slider("Particle Density", 0.1, 25.0, c.density, "%.1f", v -> c.density = v);
         slider("Max Distance", 32, 512, c.maxDistance, "%.0f", v -> c.maxDistance = v);
         slider("Max Active Nukes", 1, 12, c.maxActive, "%.0f", v -> c.maxActive = (int) Math.round(v));
         slider("Min Separation", 0, 16, c.minSeparation, "%.1f", v -> c.minSeparation = v);
